@@ -1,5 +1,10 @@
 - year: "current"
   events:
+    - description: Start my intern journey at XPENG Robotics Center! 
+      date: "2026-01"
+      icon2: /assets/images/icons/XPENG.svg
+- year: "2025"
+  events:
     - description: I got the National Scholarship✌
       date: "2025-09"
       blog: <span>blog comming soon!</span>

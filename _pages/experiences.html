@@ -22,6 +22,9 @@ This is the experiences page
                     {% if event_item.icon %}
                         <img src="{{ event_item.icon }}" alt="icon" class="icon">
                     {% endif %}
+                    {% if event_item.icon2 %}
+                        <img src="{{ event_item.icon2 }}" alt="icon" class="icon2">
+                    {% endif %}
                     <p>{{ event_item.description }}</p>
                     {% if event_item.vlog %}
                         <p>

@@ -2,9 +2,9 @@
   author_front: ""
   me: "Xiaoji Zheng, "
   author_behind: "Ziyuan Yang, Yanhao Chen, Yuhang Peng, Yuanrong Tang, Gengyuan Liu, Bokui Chen*, Jiangtao Gong*"
-  where: ""
+  where: "ICML 2026"
   figure: /assets/images/projects/co-irl.jpg
-  state: Under Review
+  state: Accept
   what: We are trying to conbine the advantage of imitation learning (converge fast) and reinforcement learning (trial and error) to enhance the generalization ability of autonomous driving models.
   website_link: https://seu-zxj.github.io/CoIRL-AD
   paper_link: https://arxiv.org/abs/2510.12560
