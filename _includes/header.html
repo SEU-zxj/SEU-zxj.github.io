@@ -1,19 +1,8 @@
-<aside>
-	<div class="container">
-		<nav>
-			<ul>
-                {% for item in site.data.navigation %}
-                    <li>
-                        <a href="{{ item.link }}">
-                            {{ item.name }}
-                        </a>
-                    </li>
-                {% endfor %}
-			</ul>
-		</nav>
-	</div>
-</aside>
-
-<!-- <header>
-	<h1><a href="{{ site.baseurl }}">{{ site.title }}</a></h1>
-</header> -->
+<header class="site-header">
+  <a class="wordmark" href="{{ '/' | relative_url }}">Xiaoji Zheng <span>郑孝骥</span></a>
+  <nav aria-label="Main navigation">
+    {% for item in site.data.navigation %}
+    <a href="{{ item.link | relative_url }}"{% if page.url == item.link %} aria-current="page"{% endif %}>{{ item.name }}</a>
+    {% endfor %}
+  </nav>
+</header>

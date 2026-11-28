@@ -1,6 +1,10 @@
 - year: "current"
   events:
-    - description: Start my intern journey at XPENG Robotics Center! 
+    - description: "Starting my PhD applications—nervous, but enjoying the process :)"
+      date: "2026-11"
+      figure: /assets/images/experiences/phd-applications-sunset.jpg
+      figure_caption: "Love the sunset."
+    - description: Start my intern journey at XPENG Robotics Center!
       date: "2026-01"
       icon2: /assets/images/icons/XPENG.svg
 - year: "2025"

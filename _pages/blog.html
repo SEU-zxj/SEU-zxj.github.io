@@ -1,16 +1,9 @@
 ---
 layout: page
-title: Blog
+title: Journal
+published: false
 permalink: /blog/
 ---
-
 {% for post in site.posts %}
-    <time>{{ post.date | date_to_string }}</time>
-    <h3>
-        <a href="{{ post.url }}">
-            {{ post.title }}
-        </a>
-    </h3>
+<article class="journal-entry"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%B %d, %Y" }}</time><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2></article>
 {% endfor %}
-
-<p>subscribe <a href="/feed.xml">via RSS</a></p>

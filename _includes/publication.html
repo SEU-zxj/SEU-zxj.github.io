@@ -1,0 +1,22 @@
+{% assign item = include.item %}
+<article class="publication">
+  {% if item.figure or item.video %}
+  <div class="publication-visual">
+    {% if item.figure %}<img src="{{ item.figure | relative_url }}" alt="{{ item.title | escape }} overview" loading="lazy">
+    {% else %}<video controls muted playsinline preload="none" aria-label="{{ item.title | escape }} demonstration"><source src="{{ item.video | relative_url }}" type="video/mp4"></video>{% endif %}
+  </div>
+  {% endif %}
+  <div class="publication-copy">
+    <p class="venue">{{ item.where }}</p>
+    <h3>{% if item.paper_link %}<a href="{{ item.paper_link }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h3>
+    <p class="authors">{{ item.author_front | escape }}<strong>{{ item.me | escape }}</strong>{{ item.author_behind | escape }}</p>
+    <p>{{ item.what | escape }}</p>
+    {% if item.role %}<p class="muted">{{ item.role | escape }}</p>{% endif %}
+    <div class="paper-links">
+      {% if item.paper_link %}<a href="{{ item.paper_link }}">Paper ↗</a>{% endif %}
+      {% if item.website_link %}<a href="{{ item.website_link }}">Project ↗</a>{% endif %}
+      {% if item.code_link %}<a href="{{ item.code_link }}">Code ↗</a>{% endif %}
+      {% if item.hf_link %}<a href="{{ item.hf_link }}">Models ↗</a>{% endif %}
+    </div>
+  </div>
+</article>

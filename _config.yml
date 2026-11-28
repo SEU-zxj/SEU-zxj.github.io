@@ -18,12 +18,12 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Xiaoji's Page
+title: Xiaoji Zheng
 
 name: Xiaoji Zheng
-email: student.xiaoji@qq.com
+email: student.xiaoji@gmail.com
 description: > # this means to ignore newlines until "baseurl:"
-  none
+  Robot learning, reinforcement learning, and learning from interaction. Xiaoji Zheng, Tsinghua University.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://seu-zxj.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 
@@ -43,7 +43,9 @@ sass:
 
 include: ['_pages']
 
-markdown: GFM
+markdown: kramdown
+kramdown:
+  input: GFM
 
 # Exclude from processing.
 # The following items will not be processed, by default.
